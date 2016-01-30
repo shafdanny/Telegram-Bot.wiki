@@ -1,1 +1,2 @@
 - [Home](https://github.com/shafdanny/Telegram-Bot/wiki)
+- [Getting Started](https://github.com/shafdanny/Telegram-Bot/Getting-Started)
