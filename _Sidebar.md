@@ -1,1 +1,1 @@
-- Home
+- [Home](https://github.com/shafdanny/Telegram-Bot/wiki)
