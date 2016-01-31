@@ -1,3 +1,4 @@
 - [Home](https://github.com/shafdanny/Telegram-Bot/wiki)
 - [Getting Started](https://github.com/shafdanny/Telegram-Bot/wiki/Getting-Started)
 - [How To Use](https://github.com/shafdanny/Telegram-Bot/wiki/How-To-Use)
+- [Example](https://github.com/shafdanny/Telegram-Bot/wiki/Example)
